@@ -29,7 +29,7 @@
     <text x="538" y="170" font-size="42" font-weight="700" fill="#39d353">68</text>
     <text x="538" y="198" font-size="13" fill="#8b949e">关注者</text>
 
-    <text x="753" y="170" font-size="42" font-weight="700" fill="#39d353">7<tspan font-size="22" fill="#56b6c2">y</tspan></text>
+    <text x="753" y="170" font-size="42" font-weight="700" fill="#39d353">8<tspan font-size="22" fill="#56b6c2">y</tspan></text>
     <text x="753" y="198" font-size="13" fill="#8b949e">GitHub 年龄</text>
   </g>
 
@@ -37,7 +37,7 @@
   <text x="26" y="248" font-size="13.5" fill="#abb2bf">原创仓库 <tspan fill="#c9d1d9">71</tspan>  ·  Fork <tspan fill="#c9d1d9">137</tspan>  ·  Following <tspan fill="#c9d1d9">4</tspan>  ·  主力语言 <tspan fill="#dea584">Rust</tspan> / <tspan fill="#3178c6">TypeScript</tspan> / <tspan fill="#f05138">Swift</tspan></text>
 
   <!-- note -->
-  <text x="26" y="278" font-size="12.5" fill="#6e7681"># 截至 2026-12 · 基于 GitHub 公开数据自动统计</text>
+  <text x="26" y="278" font-size="12.5" fill="#6e7681"># 截至 2027-01 · 基于 GitHub 公开数据自动统计</text>
 
   <!-- cursor -->
   <text x="26" y="312" font-size="15"><tspan fill="#27c93f">$</tspan></text>
